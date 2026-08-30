@@ -63,7 +63,9 @@ An experimental face-recognition project exploring **image preprocessing, PCA-ba
 ---
 
 ## 🛠️ Tech Stack
-
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,cpp,html,css,js,fastapi,tensorflow,git,github,jupyter&perline=6" />
+</p>
 ### Languages
 
 `Python` · `Java` · `C++`
