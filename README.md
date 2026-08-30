@@ -40,7 +40,8 @@ I enjoy taking an idea from a problem statement → designing a solution → bui
 </a>
 
 </p>
-### 🧠 CogniPlan AI
+
+### 🧠 CogniPlan-AI
 
 **An intelligent AI-powered study planning system**
 
