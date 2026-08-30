@@ -29,7 +29,14 @@ I enjoy taking an idea from a problem statement → designing a solution → bui
 ---
 
 ## 🚀 Featured Projects
-
+<p align="center">
+  <a href="https://github.com/sanchita25bai11100/CogniPlan-AI">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=sanchita25bai11100&repo=CogniPlan-AI&theme=default&title_color=ec4899&icon_color=ec4899&border_color=f3d4e5" />
+  </a>
+  <a href="https://github.com/sanchita25bai11100/MumCare">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=sanchita25bai11100&repo=MumCare&theme=default&title_color=ec4899&icon_color=ec4899&border_color=f3d4e5" />
+  </a>
+</p>
 ### 🧠 CogniPlan AI
 
 **An intelligent AI-powered study planning system**
