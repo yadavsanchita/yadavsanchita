@@ -114,9 +114,7 @@ I'm particularly interested in projects where **AI meets real-world problems** �
 ---
 
 ## 📈 GitHub Journey
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sanchita25bai11100&show_icons=true&hide_border=true&title_color=ec4899&icon_color=ec4899&text_color=555555" height="165"/>
-</p>
+
 I use GitHub to document my learning, experiment with ideas, build projects and gradually turn concepts into working software.
 
 ### 💗 Let's Connect
