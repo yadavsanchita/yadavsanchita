@@ -62,15 +62,6 @@ The system is designed around a responsible AI philosophy where AI **supports ra
 
 ---
 
-### 👁️ Face Recognition System
-
-**Machine Learning + Computer Vision**
-
-An experimental face-recognition project exploring **image preprocessing, PCA-based dimensionality reduction and neural-network classification**.
-
-**Tech:** `Python` `PCA` `TensorFlow` `Machine Learning` `Computer Vision`
-
----
 
 ## 🛠️ Tech Stack
 <p align="center">
