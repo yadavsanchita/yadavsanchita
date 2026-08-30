@@ -1,9 +1,113 @@
-# Hi, I'm Sanchita Yadav !
+# 🌷 Hi, I'm Sanchita Yadav!
 
- B.Tech Student (1st Year) 
- CSE- AIML
- VIT Bhopal University  
+### `CSE-AIML Student • AI/ML Explorer • Builder`
 
- I am interested in learning new technologies and improving my digital skills.
+> ✨ Turning ideas into intelligent, useful & human-centered technology.
 
- Currently exploring programming and digital tools.
+I'm a **B.Tech Computer Science & Engineering (AI & ML)** student at **VIT Bhopal University**, exploring the intersection of **Artificial Intelligence, Machine Learning and software development**.
+
+I enjoy taking an idea from a problem statement → designing a solution → building a working prototype.
+
+---
+
+## 🩷 What I'm Building
+
+| 🧠 Artificial Intelligence | 💻 Software Development |
+| -------------------------- | ----------------------- |
+| Machine Learning           | Python                  |
+| AI-powered applications    | Java                    |
+| Intelligent systems        | C++                     |
+| NLP & AI assistants        | FastAPI                 |
+| Computer Vision            | Git & GitHub            |
+
+---
+
+## 🚀 Featured Projects
+
+### 🧠 CogniPlan AI
+
+**An intelligent AI-powered study planning system**
+
+A personalized planning concept designed to help students organize learning, manage priorities and build more effective study routines.
+
+**Tech:** `Python` `AI` `Intelligent Systems` `Automation`
+
+---
+
+### 🌷 MumCare
+
+**AI-assisted maternal support platform**
+
+A human-centered healthcare technology prototype combining **symptom-risk guidance, emotional check-ins, healthcare organization and care navigation**.
+
+The system is designed around a responsible AI philosophy where AI **supports rather than replaces healthcare professionals**.
+
+**Tech:** `Python` `FastAPI` `AI` `NLP` `Healthcare Technology`
+
+---
+
+### 👁️ Face Recognition System
+
+**Machine Learning + Computer Vision**
+
+An experimental face-recognition project exploring **image preprocessing, PCA-based dimensionality reduction and neural-network classification**.
+
+**Tech:** `Python` `PCA` `TensorFlow` `Machine Learning` `Computer Vision`
+
+---
+
+## 🛠️ Tech Stack
+
+### Languages
+
+`Python` · `Java` · `C++`
+
+### AI / ML
+
+`Machine Learning` · `Computer Vision` · `NLP` · `TensorFlow`
+
+### Development
+
+`FastAPI` · `HTML` · `CSS` · `JavaScript`
+
+### Tools
+
+`Git` · `GitHub` · `Jupyter Notebook` · `Canva`
+
+---
+
+## 🌱 Currently Learning
+
+* 🤖 Artificial Intelligence & Machine Learning
+* 📊 Data Structures & Algorithms
+* 🐍 Advanced Python
+* ☕ Java & Object-Oriented Programming
+* 🌐 Full-Stack Development
+* 🧠 Building practical AI applications
+
+---
+
+## 🎯 My Goal
+
+> **Build technology that is not only intelligent, but genuinely useful to people.**
+
+I'm particularly interested in projects where **AI meets real-world problems** — from education and healthcare to everyday productivity.
+
+---
+
+## 📈 GitHub Journey
+
+I use GitHub to document my learning, experiment with ideas, build projects and gradually turn concepts into working software.
+
+### 💗 Let's Connect
+
+I'm always open to learning, collaborating and building interesting things.
+
+**📍 VIT Bhopal University**
+**🎓 B.Tech CSE — AI & ML**
+
+---
+
+<p align="center">
+  <i>✨ Learning • Building • Experimenting • Growing ✨</i>
+</p>
