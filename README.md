@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=ffb6d9,ffd6e8,fce4ec&height=220&section=header&text=Sanchita%20Yadav&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=AI%20%7C%20ML%20%7C%20Building%20Ideas%20into%20Technology&descAlignY=58&descSize=18" width="100%"/>
+</p>
 # 🌷 Hi, I'm Sanchita Yadav!
 
 ### `CSE-AIML Student • AI/ML Explorer • Builder`
