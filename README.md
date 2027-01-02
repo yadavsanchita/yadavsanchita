@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,45:0B1220,100:123B5C&height=230&section=header&text=Sanchita%20Yadav&fontSize=46&fontColor=E6F6FF&fontAlignY=38&desc=Computer%20Vision%20%7C%20Intelligent%20Systems%20%7C%20Safety%20Tech&descSize=17&descAlignY=58" alt="Sanchita Yadav — Computer Vision, Intelligent Systems and Safety Tech" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:030014,42:12071F,72:1E1B4B,100:4C1D95&height=230&section=header&text=Sanchita%20Yadav&fontSize=46&fontColor=EDE9FE&fontAlignY=38&desc=Computer%20Vision%20%7C%20Intelligent%20Systems%20%7C%20Safety%20Tech&descSize=17&descAlignY=58" alt="Sanchita Yadav — Computer Vision, Intelligent Systems and Safety Tech" />
 
 ### I build systems that see, decide and respond.
 
@@ -28,7 +28,7 @@ I like taking a problem from first principles to a working system: architecture,
 
 ### KRISIS Command Grid
 
-[![Open KRISIS](https://img.shields.io/badge/OPEN-KRISIS-0B1220?style=for-the-badge&logo=github&logoColor=22D3EE)](https://github.com/yadavsanchita/krisis-command-grid)
+[![Open KRISIS](https://img.shields.io/badge/OPEN-KRISIS-12071F?style=for-the-badge&logo=github&logoColor=A78BFA)](https://github.com/yadavsanchita/krisis-command-grid)
 
 **AI-powered emergency detection and crisis coordination platform**
 
@@ -56,7 +56,7 @@ Phi-T.E.R. is an award-winning campus safety system built by **Team Why-Φ's Fau
 - Implemented BLE SOS/FALL notifications
 - Built the backend tactical command dashboard UI with real-time updates
 
-[![Open Phi-T.E.R.](https://img.shields.io/badge/OPEN-PHI--T.E.R.-0B1220?style=for-the-badge&logo=github&logoColor=22D3EE)](https://github.com/divyajalan25/Phi.T.E.R.)
+[![Open Phi-T.E.R.](https://img.shields.io/badge/OPEN-PHI--T.E.R.-12071F?style=for-the-badge&logo=github&logoColor=A78BFA)](https://github.com/divyajalan25/Phi.T.E.R.)
 
 <img src="assets/phi-ter-award-certificate.jpg" alt="Phi-T.E.R. 2nd Runner-Up certificate" width="720" />
 
