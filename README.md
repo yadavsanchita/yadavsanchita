@@ -1,43 +1,34 @@
-<p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=F8A8C8&height=220&section=header&text=Sanchita%20Yadav&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=AI%20%7C%20ML%20%7C%20Building%20Ideas%20into%20Technology&descAlignY=60&descSize=17"
-    width="100%"
-  />
-</p>
+<div align="center">
 
-# 🌷 Hi, I'm Sanchita Yadav!
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,45:0B1220,100:123B5C&height=230&section=header&text=Sanchita%20Yadav&fontSize=46&fontColor=E6F6FF&fontAlignY=38&desc=Computer%20Vision%20%7C%20Intelligent%20Systems%20%7C%20Safety%20Tech&descSize=17&descAlignY=58" alt="Sanchita Yadav — Computer Vision, Intelligent Systems and Safety Tech" />
 
-### `CSE-AIML Student • AI/ML Explorer • Builder`
+### I build systems that see, decide and respond.
 
-> ✨ Turning ideas into intelligent, useful & human-centered technology.
+Computer Science undergraduate at **VIT Bhopal University**, focused on computer vision, intelligent software and technology for safety-critical environments.
 
-I'm a **B.Tech Computer Science & Engineering (AI & ML)** student at **VIT Bhopal University**, exploring the intersection of **Artificial Intelligence, Machine Learning and software development**.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sanchita-yadav-20439a3b9)
+[![GitHub](https://img.shields.io/badge/GitHub-yadavsanchita-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yadavsanchita)
 
-I enjoy taking an idea from a problem statement → designing a solution → building a working prototype.
+</div>
 
 ---
 
-## 🩷 What I'm Building
+## Focus
 
-| 🧠 Artificial Intelligence | 💻 Software Development |
-| -------------------------- | ----------------------- |
-| Machine Learning           | Python                  |
-| AI-powered applications    | Java                    |
-| Intelligent systems        | C++                     |
-| NLP & AI assistants        | FastAPI                 |
-| Computer Vision            | Git & GitHub            |
+- **Computer vision:** detection, tracking and real-time scene understanding
+- **Intelligent systems:** escalation logic, responder routing and decision support
+- **Safety technology:** emergency response, wearable devices and campus-scale tracking
+- **Software engineering:** APIs, dashboards, embedded systems and deployable prototypes
+
+I like taking a problem from first principles to a working system: architecture, implementation, testing and a clear demo.
 
 ---
 
-## 🚀 Featured Projects
+## Featured Work
 
-### 🚨 KRISIS Command Grid
+### KRISIS Command Grid
 
-<p align="center">
-  <a href="https://github.com/yadavsanchita/krisis-command-grid">
-    <img src="https://img.shields.io/badge/Open%20KRISIS-EC4899?style=for-the-badge&logo=github&logoColor=white" alt="Open KRISIS repository" />
-  </a>
-</p>
+[![Open KRISIS](https://img.shields.io/badge/OPEN-KRISIS-0B1220?style=for-the-badge&logo=github&logoColor=22D3EE)](https://github.com/yadavsanchita/krisis-command-grid)
 
 **AI-powered emergency detection and crisis coordination platform**
 
@@ -47,13 +38,13 @@ I enjoy taking an idea from a problem statement → designing a solution → bui
 - Three-tap Floor-Area-Room SOS portal with Twilio SMS/voice dispatch
 - First-author IEEE-format research paper; currently extending KRISIS with a digital twin and drone-assisted situational awareness
 
-**Tech:** `Python` `YOLOv8` `OpenCV` `Flask` `SQLite` `Twilio` `Three.js` `WebSockets`
+**Stack:** `Python` `YOLOv8` `OpenCV` `Flask` `SQLite` `Twilio` `Three.js` `WebSockets`
 
 ---
 
 ### Φ-T.E.R. — Tactical Safety & Emergency Response
 
-**🏆 2nd Runner-Up, Hardware Projects and Robotics Track — Summer of Code Fest 2.0**
+**2nd Runner-Up, Hardware Projects and Robotics Track — Summer of Code Fest 2.0**
 
 Phi-T.E.R. is an award-winning campus safety system built by **Team Why-Φ's Fault**, combining an ESP32 smart safety tag, Android companion app, FastAPI backend, tactical command dashboard and Twilio emergency alerts.
 
@@ -65,72 +56,40 @@ Phi-T.E.R. is an award-winning campus safety system built by **Team Why-Φ's Fau
 - Implemented BLE SOS/FALL notifications
 - Built the backend tactical command dashboard UI with real-time updates
 
-<p align="center">
-  <a href="https://github.com/divyajalan25/Phi.T.E.R.">
-    <img src="https://img.shields.io/badge/Open%20Phi--T.E.R.-EC4899?style=for-the-badge&logo=github&logoColor=white" alt="Open Phi-T.E.R. repository" />
-  </a>
-</p>
+[![Open Phi-T.E.R.](https://img.shields.io/badge/OPEN-PHI--T.E.R.-0B1220?style=for-the-badge&logo=github&logoColor=22D3EE)](https://github.com/divyajalan25/Phi.T.E.R.)
 
-<p align="center">
-  <img src="assets/phi-ter-award-certificate.jpg" alt="Phi-T.E.R. 2nd Runner-Up certificate" width="760" />
-</p>
+<img src="assets/phi-ter-award-certificate.jpg" alt="Phi-T.E.R. 2nd Runner-Up certificate" width="720" />
 
 ---
 
-## 🛠️ Tech Stack
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,cpp,html,css,js,fastapi,tensorflow,git,github,jupyter&perline=6" />
-</p>
-### Languages
+## Toolkit
 
-`Python` · `Java` · `C++`
+<div align="center">
 
-### AI / ML
+<img src="https://skillicons.dev/icons?i=python,cpp,java,kotlin,fastapi,flask,html,css,js,git,github&theme=dark" alt="Python, C++, Java, Kotlin, FastAPI, Flask, HTML, CSS, JavaScript, Git and GitHub" />
 
-`Machine Learning` · `Computer Vision` · `NLP` · `TensorFlow`
+</div>
 
-### Development
-
-`FastAPI` · `HTML` · `CSS` · `JavaScript`
-
-### Tools
-
-`Git` · `GitHub` · `Jupyter Notebook` · `Canva`
+**Core:** Python · C++ · Java · Kotlin  
+**Vision & intelligence:** OpenCV · YOLOv8 · Machine Learning · NLP  
+**Backend & interfaces:** Flask · FastAPI · REST APIs · HTML · CSS · JavaScript  
+**Embedded:** ESP32 · BLE · GPS/GNSS · Sensor systems
 
 ---
 
-## 🌱 Currently Learning
+## Currently
 
-* 🤖 Artificial Intelligence & Machine Learning
-* 📊 Data Structures & Algorithms
-* 🐍 Advanced Python
-* ☕ Java & Object-Oriented Programming
-* 🌐 Full-Stack Development
-* 🧠 Building practical AI applications
+- Strengthening KRISIS with richer simulation, persistence and deployment
+- Building deeper foundations in data structures, algorithms and system design
+- Exploring open-source contribution and research opportunities
+- Turning prototypes into documented, testable and demonstrable software
 
 ---
 
-## 🎯 My Goal
+<div align="center">
 
-> **Build technology that is not only intelligent, but genuinely useful to people.**
+**VIT Bhopal University · Bhopal, India**
 
-I'm particularly interested in projects where **AI meets real-world problems** — from education and healthcare to everyday productivity.
+*Build technology that is intelligent, reliable and genuinely useful.*
 
----
-
-## 📈 GitHub Journey
-
-I use GitHub to document my learning, experiment with ideas, build projects and gradually turn concepts into working software.
-
-### 💗 Let's Connect
-
-I'm always open to learning, collaborating and building interesting things.
-
-**📍 VIT Bhopal University**
-**🎓 B.Tech CSE — AI & ML**
-
----
-
-<p align="center">
-  <i>✨ Learning • Building • Experimenting • Growing ✨</i>
-</p>
+</div>
