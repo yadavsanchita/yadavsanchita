@@ -34,7 +34,9 @@ I enjoy taking an idea from a problem statement → designing a solution → bui
 ### 🚨 KRISIS Command Grid
 
 <p align="center">
-  <img src="https://img.shields.io/badge/KRISIS%20Repository-In%20Progress-EC4899?style=for-the-badge&logo=github&logoColor=white" alt="KRISIS repository in progress" />
+  <a href="https://github.com/yadavsanchita/krisis-command-grid">
+    <img src="https://img.shields.io/badge/Open%20KRISIS-EC4899?style=for-the-badge&logo=github&logoColor=white" alt="Open KRISIS repository" />
+  </a>
 </p>
 
 **AI-powered emergency detection and crisis coordination platform**
