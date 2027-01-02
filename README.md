@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:030014,42:12071F,72:1E1B4B,100:4C1D95&height=230&section=header&text=Sanchita%20Yadav&fontSize=46&fontColor=EDE9FE&fontAlignY=38&desc=Computer%20Vision%20%7C%20Intelligent%20Systems%20%7C%20Safety%20Tech&descSize=17&descAlignY=58" alt="Sanchita Yadav — Computer Vision, Intelligent Systems and Safety Tech" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:030014,42:12071F,72:1E1B4B,100:4C1D95&height=230&section=header&text=Sanchita%20Yadav&fontSize=46&fontColor=EDE9FE&fontAlignY=38&desc=AI%20Engineering%20%7C%20Software%20%7C%20Research%20%26%20Building&descSize=17&descAlignY=58" alt="Sanchita Yadav — AI Engineering, Software, Research and Building" />
 
-### I build systems that see, decide and respond.
+### I turn ambitious ideas into working systems.
 
-Computer Science undergraduate at **VIT Bhopal University**, focused on computer vision, intelligent software and technology for safety-critical environments.
+Computer Science undergraduate at **VIT Bhopal University**, exploring where **AI, software, hardware, data and design** meet. My work moves between intelligent applications, computer vision, geospatial systems, embedded devices and research prototypes — I am interested in the whole journey from an idea to something people can actually use.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sanchita-yadav-20439a3b9)
 [![GitHub](https://img.shields.io/badge/GitHub-yadavsanchita-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yadavsanchita)
@@ -13,14 +13,14 @@ Computer Science undergraduate at **VIT Bhopal University**, focused on computer
 
 ---
 
-## Focus
+## What I Explore
 
-- **Computer vision:** detection, tracking and real-time scene understanding
-- **Intelligent systems:** escalation logic, responder routing and decision support
-- **Safety technology:** emergency response, wearable devices and campus-scale tracking
-- **Software engineering:** APIs, dashboards, embedded systems and deployable prototypes
+- **AI engineering:** applied machine learning, computer vision, language models, agents, retrieval and evaluation
+- **Software & systems:** APIs, web and mobile products, dashboards, architecture and developer tools
+- **Physical computing:** sensors, wearables, IoT and location-aware experiences
+- **Research & experimentation:** papers, benchmarks, hackathons, open source and rapid prototypes
 
-I like taking a problem from first principles to a working system: architecture, implementation, testing and a clear demo.
+The common thread is building across boundaries — combining models, code, hardware and thoughtful interfaces instead of staying inside one narrow lane.
 
 ---
 
