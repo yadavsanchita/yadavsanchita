@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:030014,42:12071F,72:1E1B4B,100:4C1D95&height=230&section=header&text=Sanchita%20Yadav&fontSize=46&fontColor=EDE9FE&fontAlignY=38&desc=AI%20Engineering%20%7C%20Software%20%7C%20Research%20%26%20Building&descSize=17&descAlignY=58" alt="Sanchita Yadav — AI Engineering, Software, Research and Building" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:030014,42:12071F,72:1E1B4B,100:4C1D95&height=230&section=header&text=Sanchita%20Yadav&fontSize=46&fontColor=EDE9FE&fontAlignY=38&desc=AI%20Engineering%20%7C%20Software%20%7C%20Research%20%26amp%3B%20Building&descSize=17&descAlignY=58" alt="Sanchita Yadav — AI Engineering, Software, Research and Building" />
 
 ### I turn ambitious ideas into working systems.
 
